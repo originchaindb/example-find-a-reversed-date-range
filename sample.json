@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Apple",
+    "picked_day": 3,
+    "packed_day": 4
+  },
+  {
+    "id": "Pear",
+    "picked_day": 6,
+    "packed_day": 5
+  },
+  {
+    "id": "Peach",
+    "picked_day": 7,
+    "packed_day": 7
+  }
+]
