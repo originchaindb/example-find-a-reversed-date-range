@@ -1,6 +1,6 @@
 # Find a reversed date range
 
-**Orchard logistics** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3108) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-reversed-date-range)
+**Orchard logistics** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3108)
 
 **Was a crate packed before harvest?** An orchard tracks picking and packing within a single week. A reversed date can make an ordinary job look like time travel.
 
